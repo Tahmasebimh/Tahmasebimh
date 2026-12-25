@@ -2,8 +2,8 @@
 <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity=".7"/><stop offset="1" stop-color="#7c3aed" stop-opacity=".05"/></linearGradient></defs>
 <style>text{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#e6edf3}.m{font-size:12px;text-anchor:middle;fill:#8b949e}</style>
 <rect width="860" height="265" rx="14" fill="#0d1117"/>
-<text x="30" y="36" font-size="17" font-weight="600">5,232 contributions in the last year</text>
-<polygon points="40,225 40,222 111,216 182,214 253,213 324,210 395,195 466,179 537,167 608,140 679,71 750,65 821,65 821,225" fill="url(#g)"/>
-<polyline points="40,222 111,216 182,214 253,213 324,210 395,195 466,179 537,167 608,140 679,71 750,65 821,65" fill="none" stroke="#22d3ee" stroke-width="3" stroke-linejoin="round" stroke-dasharray="1600" stroke-dashoffset="0"><animate attributeName="stroke-dashoffset" from="1600" to="0" dur="2s"/></polyline>
+<text x="30" y="36" font-size="17" font-weight="600">5,234 contributions in the last year</text>
+<polygon points="40,225 40,222 111,216 182,214 253,213 324,210 395,195 466,179 537,167 608,140 679,71 750,66 821,65 821,225" fill="url(#g)"/>
+<polyline points="40,222 111,216 182,214 253,213 324,210 395,195 466,179 537,167 608,140 679,71 750,66 821,65" fill="none" stroke="#22d3ee" stroke-width="3" stroke-linejoin="round" stroke-dasharray="1600" stroke-dashoffset="0"><animate attributeName="stroke-dashoffset" from="1600" to="0" dur="2s"/></polyline>
 <text x="40" y="248" class="m">Jan</text><text x="111" y="248" class="m">Feb</text><text x="182" y="248" class="m">Mar</text><text x="253" y="248" class="m">Apr</text><text x="324" y="248" class="m">May</text><text x="395" y="248" class="m">Jun</text><text x="466" y="248" class="m">Jul</text><text x="537" y="248" class="m">Aug</text><text x="608" y="248" class="m">Sep</text><text x="679" y="248" class="m">Oct</text><text x="750" y="248" class="m">Nov</text><text x="821" y="248" class="m">Dec</text>
 </svg>

@@ -17,14 +17,18 @@
 I build LLM agents and automation that teams use.
 
 <p align="center">
-  <img src="assets/impact.svg" alt="Jira admin agent saves over 20 hours a week. Video platform with 1M+ users. Shipping production apps since 2019." width="860">
+  <img src="assets/impact.svg" alt="Divan, an AI agent platform for product management, which I build and run. Live in production at two companies. Demand intake and triage, planning agents, standup and reports, bots and knowledge. 1M+ users on a video platform. Led the Android team at Filmnet through a Kotlin Multiplatform rewrite for Android, Android TV and iOS. Shipping production apps since 2019." width="860">
 </p>
 
 ## What I do now
 
+- **Divan:** an AI agent platform for product management. I build and run it. It is live in production at two companies.
+  - Demand intake and triage, with a ranked backlog.
+  - Planning agents: product planning, sprint planner and backlog refinement.
+  - Daily standup, sprint progress and scoped reports.
+  - Telegram bots, knowledge base and onboarding.
 - **AI Transformation Lead at Technolife.**
-- **Divan:** I build and run this AI agent platform for product management.
-- **Jira admin agent:** it covers the work of a dedicated admin and saves over 20 hours a week.
+- **Jira admin agent:** an agent I built to do Jira admin work.
 
 <p align="center">
   <img src="assets/workflow.svg" alt="Where I put AI: product flow, specs, code review, tests and operations" width="860">

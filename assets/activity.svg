@@ -2,12 +2,12 @@
 <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c6f36b" stop-opacity=".34"/><stop offset="1" stop-color="#c6f36b" stop-opacity="0"/></linearGradient></defs>
 <style>.act text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.am{font-size:18px;text-anchor:middle;fill:#aab0be}.al{stroke-dasharray:100;animation:ad 2s ease-out}@keyframes ad{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.al{animation:none}}</style>
 <rect width="860" height="375" rx="24" fill="#0e1015"/>
-<text x="36" y="78" font-size="54" font-weight="800" letter-spacing="-1" fill="#c6f36b">5,235</text>
+<text x="36" y="78" font-size="54" font-weight="800" letter-spacing="-1" fill="#c6f36b">5,236</text>
 <text x="38" y="112" font-size="22" fill="#aab0be">contributions in the last year</text>
 <path d="M48 142H812" stroke="#2b303d" stroke-dasharray="2 6"/><path d="M48 230H812" stroke="#2b303d" stroke-dasharray="2 6"/>
 <path d="M48 318H812" stroke="#2b303d" stroke-width="1.5"/>
-<polygon points="48,318 48.0,314.3 117.5,308.4 186.9,305.9 256.4,304.6 325.8,301.3 395.3,285.0 464.7,267.8 534.2,254.3 603.6,224.7 673.1,148.2 742.5,142.6 812.0,142.0 812.0,318" fill="url(#g)"/>
-<polyline class="al" pathLength="100" points="48.0,314.3 117.5,308.4 186.9,305.9 256.4,304.6 325.8,301.3 395.3,285.0 464.7,267.8 534.2,254.3 603.6,224.7 673.1,148.2 742.5,142.6 812.0,142.0" fill="none" stroke="#c6f36b" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="48,318 48.0,314.3 117.5,308.4 186.9,305.9 256.4,304.6 325.8,301.3 395.3,285.0 464.7,267.8 534.2,254.3 603.6,224.7 673.1,148.2 742.5,142.7 812.0,142.0 812.0,318" fill="url(#g)"/>
+<polyline class="al" pathLength="100" points="48.0,314.3 117.5,308.4 186.9,305.9 256.4,304.6 325.8,301.3 395.3,285.0 464.7,267.8 534.2,254.3 603.6,224.7 673.1,148.2 742.5,142.7 812.0,142.0" fill="none" stroke="#c6f36b" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="812.0" cy="142.0" r="14" fill="#c6f36b" fill-opacity=".2"/><circle cx="812.0" cy="142.0" r="6" fill="#c6f36b"/>
 <text x="48" y="352" class="am">Jan</text><text x="117" y="352" class="am">Feb</text><text x="187" y="352" class="am">Mar</text><text x="256" y="352" class="am">Apr</text><text x="326" y="352" class="am">May</text><text x="395" y="352" class="am">Jun</text><text x="465" y="352" class="am">Jul</text><text x="534" y="352" class="am">Aug</text><text x="604" y="352" class="am">Sep</text><text x="673" y="352" class="am">Oct</text><text x="743" y="352" class="am">Nov</text><text x="812" y="352" class="am">Dec</text>
 </svg>

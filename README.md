@@ -31,7 +31,7 @@ I build LLM agents and automation that teams use.
 - **Jira admin agent:** an agent I built to do Jira admin work.
 
 <p align="center">
-  <img src="assets/workflow.svg" alt="Where I put AI: product flow, specs, code review, tests and operations" width="860">
+  <img src="assets/workflow.svg" alt="Where I put AI: product flow with Divan, specs, code review and tests" width="860">
 </p>
 
 ## Before
